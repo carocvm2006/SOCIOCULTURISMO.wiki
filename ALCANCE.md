@@ -33,4 +33,10 @@ Nuestras preguntas se basan en la cultura general e historia en grado 9 y 10:
 ![](https://user-images.githubusercontent.com/90900768/133949866-82cf47dc-4e3e-4767-8363-24b41c39771a.jpg)<br>
 ![](https://user-images.githubusercontent.com/90900768/133949869-41e78e60-03e2-4a3e-a6eb-f83b86fc2852.jpg)<br>
 ![](https://user-images.githubusercontent.com/90900768/133949876-09be9dfb-33a0-49e0-9d67-c11dae2900e5.jpg)<br>
-![](https://user-images.githubusercontent.com/90900768/133949899-68de6967-8d43-4f9b-818f-1b0274d2f698.jpg)
+![](https://user-images.githubusercontent.com/90900768/133949899-68de6967-8d43-4f9b-818f-1b0274d2f698.jpg)<br>
+# PROTOTIPOS DE BAJA FIDELIDAD
+![](https://user-images.githubusercontent.com/90900768/133948908-ca16b1e4-ac41-45f5-9b37-4b371d4244d9.png)<br>
+![](https://user-images.githubusercontent.com/90900768/133948933-cfdaccc6-8f45-4197-be30-a5db9dc13baf.png)<br>
+![](https://user-images.githubusercontent.com/90900768/133948944-677158ef-12c4-4e2b-b2f6-93c68f8ad810.png)<br>
+![](https://user-images.githubusercontent.com/90900768/133948962-abdf1aca-1863-4bf0-add1-a3caabddd9ae.png)<br>
+![](https://user-images.githubusercontent.com/90900768/133948966-3da67cf9-1428-41bc-b930-7cc9248acd28.png)<br>
