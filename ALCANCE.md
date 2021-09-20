@@ -25,7 +25,10 @@ Nuestras preguntas se basan en la cultura general e historia en grado 9 y 10.<br
 ![](https://user-images.githubusercontent.com/90900768/133949899-68de6967-8d43-4f9b-818f-1b0274d2f698.jpg)<br>
 # PROTOTIPOS DE BAJA FIDELIDAD
 ![](https://user-images.githubusercontent.com/90900768/133948908-ca16b1e4-ac41-45f5-9b37-4b371d4244d9.png)<br>
+![](https://user-images.githubusercontent.com/90901302/133963313-a4f3653d-e166-4ad9-8dd1-750e101df5c2.jpeg)<br>
 ![](https://user-images.githubusercontent.com/90900768/133948933-cfdaccc6-8f45-4197-be30-a5db9dc13baf.png)<br>
 ![](https://user-images.githubusercontent.com/90900768/133948944-677158ef-12c4-4e2b-b2f6-93c68f8ad810.png)<br>
+![](https://user-images.githubusercontent.com/90901302/133963379-fe05c56c-45dc-48b1-bb95-016b7a4b22b5.jpeg)<br>
 ![](https://user-images.githubusercontent.com/90900768/133948962-abdf1aca-1863-4bf0-add1-a3caabddd9ae.png)<br>
+![](https://user-images.githubusercontent.com/90901302/133963421-f6d129d3-c220-405e-ab9c-c0b7c4e93c98.jpeg)<br>
 ![](https://user-images.githubusercontent.com/90900768/133948966-3da67cf9-1428-41bc-b930-7cc9248acd28.png)<br>
