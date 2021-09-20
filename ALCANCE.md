@@ -24,3 +24,13 @@ Nuestras preguntas se basan en la cultura general e historia en grado 9 y 10:
 3.10 En la pantalla de correcto e incorrecto nos indica cuando el usuario acertó o no valido de buena manera su respuesta.
 3.11 La pantalla final o de premiación esta pantalla mostrará un trofeo al cual el usuario debe dar clic y aparecerá su nombre y el mensaje "felicitaciones has completado con éxito el juego".  
 # PROTOTIPOS SUCIOS 
+![](https://user-images.githubusercontent.com/90900768/133949818-433c3c75-5c54-4cf6-a87e-6154c3d3a20a.jpg)<br>
+![](https://user-images.githubusercontent.com/90900768/133949825-368ef7c6-eb86-46e5-9093-29d5520b4ea6.jpg)<br>
+![](https://user-images.githubusercontent.com/90900768/133949833-b02fb31f-aeb7-4184-b030-c8d8055abe74.jpg)<br>
+![](https://user-images.githubusercontent.com/90900768/133949838-3ab76c40-ae04-49cd-84b9-f8594e046809.jpg)<br>
+![](https://user-images.githubusercontent.com/90900768/133949845-3bf19893-2294-43bc-ab85-3088f719050a.jpg)<br>
+![](https://user-images.githubusercontent.com/90900768/133949851-87fa4607-53c0-4a8e-8bf9-01ec4c598326.jpg)<br>
+![](https://user-images.githubusercontent.com/90900768/133949866-82cf47dc-4e3e-4767-8363-24b41c39771a.jpg)<br>
+![](https://user-images.githubusercontent.com/90900768/133949869-41e78e60-03e2-4a3e-a6eb-f83b86fc2852.jpg)<br>
+![](https://user-images.githubusercontent.com/90900768/133949876-09be9dfb-33a0-49e0-9d67-c11dae2900e5.jpg)<br>
+![](https://user-images.githubusercontent.com/90900768/133949899-68de6967-8d43-4f9b-818f-1b0274d2f698.jpg)
